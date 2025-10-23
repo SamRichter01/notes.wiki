@@ -1,10 +1,12 @@
-https://www-archive.mozilla.org/editor/midasdemo/
+* A simply wysiwyg text editor entirely in vanilla js, html, and css: https://www-archive.mozilla.org/editor/midasdemo/
 
-https://curiouscoding.nl/posts/static-search-tree/#introduction
+* An interesting data structure article: https://curiouscoding.nl/posts/static-search-tree/#introduction
 
-https://web.dev/articles/critical-rendering-path/constructing-the-object-model
+* A basic overview of how chrome constructs the DOM: https://web.dev/articles/critical-rendering-path/constructing-the-object-model
 
-https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection
+* The HTMLCollection docs: https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures
+* The available data structures within JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures
+
+* A fun blog post about localstorage and some alternatives: https://dev.to/rdegges/please-stop-using-local-storage-1i04
 
