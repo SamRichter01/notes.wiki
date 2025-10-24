@@ -26,4 +26,5 @@
 * I immediately learned that **basic keyboard shortcuts like bold, underline, italics, and copy paste are all implemented out of the box in the iframe designmode.** The trouble will be in making buttons to do that.
 * I expect to interact quite a bit with the [selection interface](https://w3c.github.io/selection-api/)
 * The [editor spec in the HTML docs](https://html.spec.whatwg.org/multipage/interaction.html#dom-document-designmode-dev) will also be needed.
+* Saving is going to get me in a great deal of trouble. The DOM can't easily be serialized to JSON so I'll have to write a custom converter that traverses the dom object and builds a JSON object from it.
 
