@@ -22,5 +22,6 @@
 ### Notes ###
 
 * The [mozilla WYSIWYG editor](https://www-archive.mozilla.org/editor/midasdemo/) uses the deprecated execCommand function. execCommand is incredibly useful as it essentially allows for a rich text editor out of the box. This means I'll probably have to recreate all of that functionality from scratch. [This stackoverflow thread discussing WYSIWYG editors](https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative) should prove useful.
+* It will be best to start with basic functionality. I'll attempt to add a bold button.
 
 
