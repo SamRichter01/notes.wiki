@@ -1,3 +1,5 @@
+* A stackoverflow thread that contains useful discussion about creating a wysiwyg editor https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative
+
 * A simply wysiwyg text editor entirely in vanilla js, html, and css: https://www-archive.mozilla.org/editor/midasdemo/
 
 * An interesting data structure article: https://curiouscoding.nl/posts/static-search-tree/#introduction
