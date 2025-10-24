@@ -21,6 +21,7 @@
 
 ### Notes ###
 
+#### Working on saving and basic setup
 * The [mozilla WYSIWYG editor](https://www-archive.mozilla.org/editor/midasdemo/) uses the deprecated execCommand function. execCommand is incredibly useful as it essentially allows for a rich text editor out of the box. This means I'll probably have to recreate all of that functionality from scratch. [This stackoverflow thread discussing WYSIWYG editors](https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative) should prove useful.
 * It will be best to start with basic functionality. I'll attempt to add a bold button.
 * I immediately learned that **basic keyboard shortcuts like bold, underline, italics, and copy paste are all implemented out of the box in the iframe designmode.** The trouble will be in making buttons to do that.
@@ -29,3 +30,8 @@
 * Saving is going to get me in a great deal of trouble. The DOM can't easily be serialized to JSON so I'll have to write a custom converter that traverses the dom object and builds a JSON object from it.
 * There's a method for stringifying DOM objects laid out in [this stackoverflow thread](https://stackoverflow.com/questions/46880822/how-to-json-stringify-a-dom-element)
 * **UPDATE: I got it working by grabbing the outerhtml from the document body as described in one of the thread responses above and turning that into JSON.** The html document can be written to using a string so as soon as we retrieve the string from localStorage we can write it to the document as laid out in [this stackoverflow thread](https://stackoverflow.com/questions/10418644/how-do-i-create-an-iframe-element-and-set-the-html-of-it-dynamically)
+* I need to learn how modules work.
+
+#### Working on the bold button
+* I'll need to work with the selection object and ranges. 
+* So far I've determined that calling `win.getSelection()` returns [a selection object](https://developer.mozilla.org/en-US/docs/Web/API/Selection). This contains a handful of values that I'll need to work with like ranges and the html nodes that are selected. I can also call `toString()` on the selection object to get the plaintext content.
