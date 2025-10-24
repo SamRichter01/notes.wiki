@@ -14,3 +14,13 @@
 * Get the basic layout of the page completed.
 * Begin building the note data structures.
 * Being working on a proper rich text editor.
+
+***
+
+## 10/24 - WYSIWYG Editor Work ##
+
+### Notes ###
+
+* The [mozilla WYSIWYG editor](https://www-archive.mozilla.org/editor/midasdemo/) uses the deprecated execCommand function. execCommand is incredibly useful as it essentially allows for a rich text editor out of the box. This means I'll probably have to recreate all of that functionality from scratch. [This stackoverflow thread discussing WYSIWYG editors](https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative) should prove useful.
+
+
