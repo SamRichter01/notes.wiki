@@ -1,6 +1,6 @@
-## 10/23 - Project start ##
+# 10/23 - Project start #
 
-### Notes ###
+## Notes ##
 
 * Created basic UI mockup before class
 <img width="400" height="225" alt="NotesAppMockup drawio" src="https://github.com/user-attachments/assets/8dc2f8ac-7701-490d-9791-2e18cfc34bdd" />
@@ -9,7 +9,7 @@
 * Attempted to get localStorage working. I did succeed. I had a problem where I was accessing the textContent of the textArea rather than its value. This meant that when I tried to edit the text it wouldn't save because **typing in a textArea changes the value rather than the textContent**.
 * **I need to ensure I'm creating project branches for each feature rather than doing everything in main like I always do**
 
-### To Do ###
+## To Do ##
 
 * Get the basic layout of the page completed.
 * Begin building the note data structures.
@@ -17,11 +17,12 @@
 
 ***
 
-## 10/24 - WYSIWYG Editor Work ##
+# 10/24 - WYSIWYG Editor Work #
 
-### Notes ###
+## Notes ##
 
-#### Working on saving and basic setup
+### Working on saving and basic setup
+
 * The [mozilla WYSIWYG editor](https://www-archive.mozilla.org/editor/midasdemo/) uses the deprecated execCommand function. execCommand is incredibly useful as it essentially allows for a rich text editor out of the box. This means I'll probably have to recreate all of that functionality from scratch. [This stackoverflow thread discussing WYSIWYG editors](https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative) should prove useful.
 * It will be best to start with basic functionality. I'll attempt to add a bold button.
 * I immediately learned that **basic keyboard shortcuts like bold, underline, italics, and copy paste are all implemented out of the box in the iframe designmode.** The trouble will be in making buttons to do that.
@@ -32,6 +33,12 @@
 * **UPDATE: I got it working by grabbing the outerhtml from the document body as described in one of the thread responses above and turning that into JSON.** The html document can be written to using a string so as soon as we retrieve the string from localStorage we can write it to the document as laid out in [this stackoverflow thread](https://stackoverflow.com/questions/10418644/how-do-i-create-an-iframe-element-and-set-the-html-of-it-dynamically)
 * I need to learn how modules work.
 
-#### Working on the bold button
+### Working on the bold button
+
 * I'll need to work with the selection object and ranges. 
 * So far I've determined that calling `win.getSelection()` returns [a selection object](https://developer.mozilla.org/en-US/docs/Web/API/Selection). This contains a handful of values that I'll need to work with like ranges and the html nodes that are selected. I can also call `toString()` on the selection object to get the plaintext content.
+* So it _mostly_ works. I can press the bold button on a completely unbolded string of text and it will turn bold. Because of the complex nature of where the start of the range is, where the end of the range is, whether or not it starts in a bold node or not, and a billion other things the behavior is funky.
+* I need to fully classify the behavior or make a condition chart to understand how to deal with everything.
+* Unbolding an already bold section of text is a whole other thing. I need to first figure out if there are any bold nodes in the selection when the button is pressed and then remove all of them.
+* Bolding and unbolding also splits the text nodes into smaller nodes. I need a function to normalize them back into larger nodes.
+
