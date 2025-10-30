@@ -42,3 +42,16 @@
 * Unbolding an already bold section of text is a whole other thing. I need to first figure out if there are any bold nodes in the selection when the button is pressed and then remove all of them.
 * Bolding and unbolding also splits the text nodes into smaller nodes. I need a function to normalize them back into larger nodes.
 
+# 10/30 - Thursday Class
+
+## Recursion Plan 
+
+* Iterate recursively with Node.nextSibling and Node.firstChild (probably cleaner) or childNodes and loops.
+* Push all bold and text nodes into a stack/array.
+* Handle the start and end containers separately.
+* Check to see if the array contains all bold or not.
+* Reconnect broken text nodes when unbolding.
+* Attempt to modify only the nodes in the stack/array.
+* Create new nodes and replace the previous ones instead of wrapping.
+Adjust range start and stop points to include the new bold nodes.
+
