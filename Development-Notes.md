@@ -76,3 +76,6 @@ Adjust range start and stop points to include the new bold nodes.
         * The delete button should delete the current note in the editor.
     - A file list
         * The file list should display the notes currently in the tree and allow a user to select one.
+* It looks like I'll need to learn about [inheritance, prototypes, and classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain) in JS.
+* I also need to read [the explanation of how and when to use classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
+* [Rest parameters!](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) 
