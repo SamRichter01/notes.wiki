@@ -63,3 +63,16 @@ Adjust range start and stop points to include the new bold nodes.
 # 11/3 - Starting tagging and file system work
 
 ## Notes
+
+* The goal for today will be to get a basic file system working. Perhaps with tags.
+* I'll need to write the following features/functions
+    - The note object
+        * The note object should act as a node in the note tree.
+        * It should store the node above it, and an array of pointers to its children.
+        * It should also store a name, creation date, and the note's content.
+    - A new note button
+        * The new note button should create a new blank note object and populate the editor with it.
+    - A delete button
+        * The delete button should delete the current note in the editor.
+    - A file list
+        * The file list should display the notes currently in the tree and allow a user to select one.
