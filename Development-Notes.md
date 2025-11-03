@@ -57,5 +57,9 @@ Adjust range start and stop points to include the new bold nodes.
 
 ## Notes
 
+* I got the iterative bolding working, but not well. I need to take another step back and reevaluate.
+* Because I need to get more done, I'll make a new branch to start making actual progress this week.
 
+# 11/3 - Starting tagging and file system work
 
+## Notes
