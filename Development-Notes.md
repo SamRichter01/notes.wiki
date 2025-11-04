@@ -81,3 +81,23 @@ Adjust range start and stop points to include the new bold nodes.
 * [Rest parameters!](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) 
 * I got a crude file tree working. The file navigation is poor. I need to find a better way to populate it. It might be better to recursively search the tree to build an array of all of its elements and then operate on that array rather than doing everything recursively. 
 * I'm quite tired. Better solutions will surely present themselves tomorrow.
+
+# 11/4 - I feel good this morning.
+
+## Notes
+
+* I spent an hour polishing up the file system and making sure everything works properly. As of noon today I've worked on:
+    - Making the file system visibly select the current note
+    - Finishing the delete button. It now searches the note tree and removes the specified note by splicing it out of its parent's children array
+    - Figured out autosaving. We create a MutationObserver and set its target as the iframe's document. When the content of the document changes, it saves the note. 
+    - We autosave changes to the document title as well by checking for input in the title field
+* The code isn't very pretty, and I'm sure there are ways to make it more efficient. I'll have to take some time to do some minor refactors.
+* A lot of the code needs to be commented.
+* I still clearly don't understand recursion that well. How do you ensure that the recursive function returns the node you want? It seems like the other return options overwrite the return object that I want.
+* [This blog post about the MutationObserver interface was very helpful](https://hacks.mozilla.org/2012/05/dom-mutationobserver-reacting-to-dom-changes-without-killing-browser-performance/)
+
+** To Do
+
+* Refactor and comment code
+* Add dialogue box to confirm note deletion, and notify users that they can't delete the root note. (This behavior may need to change in the future)
+* Begin work on a tagging and search system.
