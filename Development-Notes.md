@@ -96,7 +96,7 @@ Adjust range start and stop points to include the new bold nodes.
 * I still clearly don't understand recursion that well. How do you ensure that the recursive function returns the node you want? It seems like the other return options overwrite the return object that I want.
 * [This blog post about the MutationObserver interface was very helpful](https://hacks.mozilla.org/2012/05/dom-mutationobserver-reacting-to-dom-changes-without-killing-browser-performance/)
 
-** To Do
+## To Do
 
 * Refactor and comment code
 * Add dialogue box to confirm note deletion, and notify users that they can't delete the root note. (This behavior may need to change in the future)
