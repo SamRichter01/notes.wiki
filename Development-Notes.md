@@ -79,3 +79,5 @@ Adjust range start and stop points to include the new bold nodes.
 * It looks like I'll need to learn about [inheritance, prototypes, and classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain) in JS.
 * I also need to read [the explanation of how and when to use classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
 * [Rest parameters!](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) 
+* I got a crude file tree working. The file navigation is poor. I need to find a better way to populate it. It might be better to recursively search the tree to build an array of all of its elements and then operate on that array rather than doing everything recursively. 
+* I'm quite tired. Better solutions will surely present themselves tomorrow.
