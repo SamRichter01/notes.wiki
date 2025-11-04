@@ -95,6 +95,9 @@ Adjust range start and stop points to include the new bold nodes.
 * A lot of the code needs to be commented.
 * I still clearly don't understand recursion that well. How do you ensure that the recursive function returns the node you want? It seems like the other return options overwrite the return object that I want.
 * [This blog post about the MutationObserver interface was very helpful](https://hacks.mozilla.org/2012/05/dom-mutationobserver-reacting-to-dom-changes-without-killing-browser-performance/)
+* [I used this stackoverflow answer to grab every element in the file list to make it not bold.](https://stackoverflow.com/questions/8321874/how-to-get-all-childnodes-in-js-including-all-the-grandchildren)
+    - It uses the [spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and a [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator) which I really need to work on understanding
+
 
 ## To Do
 
@@ -102,3 +105,4 @@ Adjust range start and stop points to include the new bold nodes.
 * Add dialogue box to confirm note deletion, and notify users that they can't delete the root note. (This behavior may need to change in the future)
 * Begin work on a tagging and search system.
 * Eat lunch and finish Web II's assignment
+
