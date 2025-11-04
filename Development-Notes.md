@@ -97,6 +97,7 @@ Adjust range start and stop points to include the new bold nodes.
 * [This blog post about the MutationObserver interface was very helpful](https://hacks.mozilla.org/2012/05/dom-mutationobserver-reacting-to-dom-changes-without-killing-browser-performance/)
 * [I used this stackoverflow answer to grab every element in the file list to make it not bold.](https://stackoverflow.com/questions/8321874/how-to-get-all-childnodes-in-js-including-all-the-grandchildren)
     - It uses the [spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and a [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator) which I really need to work on understanding
+* Instead of eating lunch I reworked the file list styling system and made the note's creation date appear in the editor.
 
 
 ## To Do
