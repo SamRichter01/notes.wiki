@@ -101,3 +101,4 @@ Adjust range start and stop points to include the new bold nodes.
 * Refactor and comment code
 * Add dialogue box to confirm note deletion, and notify users that they can't delete the root note. (This behavior may need to change in the future)
 * Begin work on a tagging and search system.
+* Eat lunch and finish Web II's assignment
