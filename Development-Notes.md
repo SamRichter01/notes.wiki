@@ -84,7 +84,7 @@ Adjust range start and stop points to include the new bold nodes.
 
 # 11/4 - I feel good this morning.
 
-## Notes
+## Notes (Before dinner)
 
 * I spent an hour polishing up the file system and making sure everything works properly. As of noon today I've worked on:
     - Making the file system visibly select the current note
@@ -99,6 +99,11 @@ Adjust range start and stop points to include the new bold nodes.
     - It uses the [spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and a [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator) which I really need to work on understanding
 * Instead of eating lunch I reworked the file list styling system and made the note's creation date appear in the editor.
 
+## Notes (After dinner)
+
+* I'm getting lazier and lazier when it comes to commenting and note taking while I write.
+* I reworked parts of the file system so that now you can make folders as well as notes. noteNodes now have a type variable that denotes whether they're the root (bucket), a folder, or a note.
+* **PROBLEM: Any change to the page triggers the mutationObserver. I don't know why but that needs to be fixed.**
 
 ## To Do
 
