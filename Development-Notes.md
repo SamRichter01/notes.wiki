@@ -110,6 +110,6 @@ Adjust range start and stop points to include the new bold nodes.
 * Refactor and comment code
 * Add dialogue box to confirm note deletion, and notify users that they can't delete the root note. (This behavior may need to change in the future)
 * Begin work on a tagging and search system.
-* Eat lunch, vote, and finish Web II's assignment
-* In the future I'd like to make it so you can drag around stuff in the file navigator.
+* ~~Eat lunch, vote, and finish Web II's assignment.~~ **DONE!**
+* In the future I'd like to make it so you can drag around stuff in the file navigator using the [drag and drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 
