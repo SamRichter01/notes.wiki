@@ -120,3 +120,4 @@ Adjust range start and stop points to include the new bold nodes.
 * I think I'm going to implement drag and drop first.
 * Yay! I got it working without any note type checks. A good start.
 * Working with [the drag data store](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Drag_data_store) was very problematic, but I got it working anyways.
+* I still need to prevent things from being dragged into themselves, allow things to be dragged into the root folder, [allow you to rearrange things by dragging](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Kanban_board), and prevent you from dragging things into notes.
