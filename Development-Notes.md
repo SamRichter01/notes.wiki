@@ -113,3 +113,10 @@ Adjust range start and stop points to include the new bold nodes.
 * ~~Eat lunch, vote, and finish Web II's assignment.~~ **DONE!**
 * In the future I'd like to make it so you can drag around stuff in the file navigator using the [drag and drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 
+# 11/6 - Thursday Class
+
+## Notes
+
+* I think I'm going to implement drag and drop first.
+* Yay! I got it working without any note type checks. A good start.
+* Working with [the drag data store](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Drag_data_store) was very problematic, but I got it working anyways.
