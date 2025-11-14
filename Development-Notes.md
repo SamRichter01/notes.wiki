@@ -132,3 +132,9 @@ Adjust range start and stop points to include the new bold nodes.
 * I'm trying to figure out a way to fix dragging and dropping. I think the recursive strategy isn't working for me. I'd like to store a separate, flat array of all of the nodes in the tree and use that for file system operations.
 * The problem is that I'm unable to figure out a good way to prevent notes from being dragged into their children because I can't get a recursive function that returns the node itself. Every operation has to take place in the function, so I can't back out if I find a problem.
 * Iterating over a general tree is still O(n) time so I don't think a flat array would hurt me.
+* **This is just screwy and I need to rewrite the whole thing to achieve the following behavior:**
+    - The target and origin cannot be the same
+    - The target node cannot be a note
+    - The target node cannot be within the origin node
+    - A node dragged outside of the list becomes a child of the origin
+* I will approach this with a clear head tomorrow.
