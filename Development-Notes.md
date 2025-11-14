@@ -122,3 +122,12 @@ Adjust range start and stop points to include the new bold nodes.
 * Working with [the drag data store](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Drag_data_store) was very problematic, but I got it working anyways.
 * I still need to prevent things from being dragged into themselves, allow things to be dragged into the root folder, [allow you to rearrange things by dragging](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Kanban_board), and prevent you from dragging things into notes.
 * All of my recursive functions either find a node or a find a node with a given child. I think I should replace those individual functions with two generic functions and operate outside of them.
+
+# 11/13 - Thursday Class
+
+## Notes
+
+* I think I can totally add nodes to the html list elements in the file explorer as explained [in this stackoverflow thread.](https://stackoverflow.com/questions/1402693/is-there-a-good-way-to-attach-javascript-objects-to-html-elements) They're called "expando properties" apparently. Did I just not think of this before? I don't know.
+* Yep. Just tried it and it works. [Here's the docs.](https://developer.mozilla.org/en-US/docs/Glossary/Expando) Time for a refactor!
+* I'm trying to figure out a way to fix dragging and dropping. I think the recursive strategy isn't working for me. I'd like to store a separate, flat array of all of the nodes in the tree and use that for file system operations.
+* The problem is that I'm unable to figure out a good way to prevent notes from being dragged into their children because I can't get a recursive function that returns the node itself. Every operation has to take place in the function, so I can't back out if I find a problem.
