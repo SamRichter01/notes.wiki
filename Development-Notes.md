@@ -138,3 +138,9 @@ Adjust range start and stop points to include the new bold nodes.
     - The target node cannot be within the origin node
     - A node dragged outside of the list becomes a child of the origin
 * I will approach this with a clear head tomorrow.
+
+# 11/20 - Thursday Class
+
+## Notes
+* No progress this past week.
+* As of class time I haven't slept in 32 hours. I'm gonna go home.
