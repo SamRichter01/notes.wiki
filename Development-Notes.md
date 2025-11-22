@@ -144,3 +144,38 @@ Adjust range start and stop points to include the new bold nodes.
 ## Notes
 * No progress this past week.
 * As of class time I haven't slept in 32 hours. I'm gonna go home.
+
+# 11/21 - Multiselect Day
+
+## Progress
+
+* I was able to add a multiselected to the file explorer.
+* Shift clicking selects files in a range, ctrl clicking adds individual files to the selection or removes files already selected.
+* If one of the selected files is dragged, all selected files are moved upon dropping.
+* If a file outside of the selection is dragged, only that files is moved.
+* The delete button deletes all selected files.
+
+## Notes
+
+* I added buffer objects to the main scope that store a few different things.
+    - `selectedNodeBuffer` is a flattened array that contains the selected file explorer elements
+    - `dragBuffer` is an array that contains the highest level nodes being dragged 
+    - `lastSelected` stores the node that was most recently selected so that we can use it as an anchor point for the next shift click
+* Using these buffer objects allows us to bypass sending data in a drag event. While it may sound small this saves an insane amount of headache.
+* I eliminated `dragRecursively()`, `dropRecursively()`, and `findRecursively()` because now we just store noteNode objects and don't have to go looking for them by their `creationDate` anymore. 
+* I added the function `grabRecursively()` which, when given the flat array of list elements stored in `selectedNodeBuffer`, returns the chunk of the tree that they correspond to. This is used to populate `dragBuffer` and in a few other locations.
+* Given what I've learned about recursion and everything, it might be wise to revisit the bold code, as my multiselect solution is similar to that problem.
+
+## TODO
+
+* Refactor the code so that node objects are referred to as 'files' to increase clarity
+* Continue to think about drag and drop. I think most issues when using it stem from a lack of styling. You can't really tell what's going on.
+* Add a function that reorganizes files in the tree alphabetically.
+* Add a check so that dropping a file(s) drops them into the parent folder of a note if the note is target, rather than preventing dropping in the first place.
+* Fix the serviceWorker
+* Make folders expandable in the file explorer
+* Search bar?
+* Hyperlinks within notes (probably would come after implementing rich text)
+* Tags? (No longer exciting me)
+* Styling
+
