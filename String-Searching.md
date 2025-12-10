@@ -12,3 +12,10 @@ There are a few options for search algorithms. A naive search algorithm, which w
 # Plan
 
 I have two days to complete this so I'm going to start by implementing a naive search, and then move forward from there. 
+
+I'll break down the problem like so:
+1. Build a searchable array of objects from the node names and their content.
+    - Traverse the file system.
+    - For each node, create an object that represents it, including its content and where to find it.
+    - Store the object in an array
+2. Implement a naive search algorithm
