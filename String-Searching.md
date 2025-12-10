@@ -9,3 +9,6 @@ There are a few options for search algorithms. A naive search algorithm, which w
 
 [Here's a stackoverflow thread with people discussing this issue](https://stackoverflow.com/questions/32337135/fuzzy-search-algorithm-approximate-string-matching-algorithm)
  
+# Plan
+
+I have two days to complete this so I'm going to start by implementing a naive search, and then move forward from there. 
